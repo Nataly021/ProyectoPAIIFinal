@@ -1,0 +1,14 @@
+<header class="banner">
+
+    <div>
+        <h1><%= tituloPagina %></h1>
+        <p><%= subtituloPagina %></p>
+    </div>
+
+    <div class="administrador">
+        <i class="fa-solid fa-circle-user"></i>
+        <%= Util.esc((String) session.getAttribute("nombreUsuario")) %>
+        <span class="rol-usuario"><%= Util.esc(Acceso.rol(request)) %></span>
+    </div>
+
+</header>

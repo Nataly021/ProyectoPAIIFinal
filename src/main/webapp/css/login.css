@@ -1,0 +1,314 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 19 nov 2026, 9:17:21 p. m.
+    Author     : susyo
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f4f8f8;
+}
+
+.login-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* PANEL IZQUIERDO */
+
+.login-info {
+    width: 50%;
+    background: linear-gradient(
+        145deg,
+        #052e40,
+        #07576a,
+        #00899a
+    );
+    color: white;
+    padding: 65px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.login-info::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    border: 1px solid #ffffff20;
+    border-radius: 50%;
+    right: -180px;
+    top: -130px;
+}
+
+.marca {
+    position: relative;
+    z-index: 1;
+}
+
+.marca i {
+    font-size: 65px;
+    color: #e8cd91;
+    margin-bottom: 15px;
+}
+
+.marca h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    color: #f0d99e;
+    letter-spacing: 3px;
+}
+
+.marca p {
+    font-size: 19px;
+    margin-top: 10px;
+}
+
+.mensaje {
+    position: relative;
+    z-index: 1;
+}
+
+.mensaje h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 39px;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.mensaje p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e0eff1;
+    max-width: 500px;
+}
+
+.decoracion {
+    display: flex;
+    gap: 35px;
+    color: #e8cd91;
+    font-size: 40px;
+}
+
+/* PANEL DERECHO */
+
+.login-formulario {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.form-box {
+    width: 100%;
+    max-width: 440px;
+    background: white;
+    padding: 45px;
+    border-radius: 25px;
+    box-shadow: 0 15px 45px #00000012;
+    border: 1px solid #e8dcc2;
+}
+
+.icono-login {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: #e9f5f5;
+    color: #087b8b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    margin: 0 auto 20px;
+}
+
+.form-box h2 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    color: #073c50;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #7a8b92;
+    margin: 12px 0 35px;
+}
+
+.campo {
+    margin-bottom: 23px;
+}
+
+.campo label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #263b46;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #d8e1e3;
+    border-radius: 12px;
+    padding: 0 15px;
+    background: #fafcfc;
+}
+
+.input-box:focus-within {
+    border-color: #00899a;
+}
+
+.input-box i {
+    color: #087b8b;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 16px 12px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+#verPassword {
+    cursor: pointer;
+}
+
+.opciones {
+    text-align: right;
+    margin-bottom: 25px;
+}
+
+.opciones a,
+.registro a {
+    color: #087b8b;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.opciones a:hover,
+.registro a:hover {
+    text-decoration: underline;
+}
+
+.btn-login {
+    width: 100%;
+    border: none;
+    padding: 17px;
+    border-radius: 12px;
+    background: linear-gradient(
+        90deg,
+        #07576a,
+        #00899a
+    );
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px #00899a40;
+}
+
+.registro {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #8a9a9e;
+    font-size: 13px;
+}
+
+.footer i {
+    color: #087b8b;
+    margin-right: 6px;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 850px) {
+    .login-container {
+        flex-direction: column;
+    }
+
+    .login-info,
+    .login-formulario {
+        width: 100%;
+    }
+
+    .login-info {
+        padding: 35px;
+        gap: 25px;
+    }
+
+    .marca h1 {
+        font-size: 42px;
+    }
+
+    .mensaje h2 {
+        font-size: 27px;
+    }
+
+    .decoracion {
+        display: none;
+    }
+
+    .login-formulario {
+        padding: 25px 15px;
+    }
+
+    .form-box {
+        padding: 30px 20px;
+    }
+}
+
+
+/* AVISOS */
+
+.alerta {
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin: 15px 0;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.alerta.exito {
+    background: #ecf8f1;
+    color: #1d6b43;
+}
+
+.alerta.error {
+    background: #fff0f0;
+    color: #b42318;
+}

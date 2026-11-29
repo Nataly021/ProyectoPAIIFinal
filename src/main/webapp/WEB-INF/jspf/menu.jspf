@@ -1,0 +1,70 @@
+<%!
+    private String activo(String actual, String pagina) {
+        return pagina.equals(actual) ? " class=\"activo\"" : "";
+    }
+%>
+<aside class="sidebar">
+
+    <div class="logo">
+        <div class="logo-icono">
+            <i class="fa-solid fa-paw"></i>
+        </div>
+        <h2>PAWCARE</h2>
+    </div>
+
+    <nav class="menu">
+
+        <a href="${pageContext.request.contextPath}/index.jsp"<%= activo(paginaActiva, "inicio") %>>
+            <i class="fa-solid fa-house"></i>
+            Inicio
+        </a>
+
+        <a href="${pageContext.request.contextPath}/mascotas.jsp"<%= activo(paginaActiva, "mascotas") %>>
+            <i class="fa-solid fa-paw"></i>
+            Mascotas
+        </a>
+
+        <a href="${pageContext.request.contextPath}/propietarios.jsp"<%= activo(paginaActiva, "propietarios") %>>
+            <i class="fa-solid fa-address-book"></i>
+            Propietarios
+        </a>
+
+        <a href="${pageContext.request.contextPath}/citas.jsp"<%= activo(paginaActiva, "citas") %>>
+            <i class="fa-solid fa-calendar-days"></i>
+            Citas
+        </a>
+
+        <a href="${pageContext.request.contextPath}/veterinarios.jsp"<%= activo(paginaActiva, "veterinarios") %>>
+            <i class="fa-solid fa-user-doctor"></i>
+            Veterinarios
+        </a>
+
+        <a href="${pageContext.request.contextPath}/historial.jsp"<%= activo(paginaActiva, "historial") %>>
+            <i class="fa-solid fa-notes-medical"></i>
+            Historial clínico
+        </a>
+
+        <a href="${pageContext.request.contextPath}/vacunacion.jsp"<%= activo(paginaActiva, "vacunacion") %>>
+            <i class="fa-solid fa-syringe"></i>
+            Vacunación
+        </a>
+
+        <% if (Acceso.tieneRol(request, Acceso.ADMIN)) { %>
+        <a href="${pageContext.request.contextPath}/usuarios.jsp"<%= activo(paginaActiva, "usuarios") %>>
+            <i class="fa-solid fa-users-gear"></i>
+            Usuarios
+        </a>
+        <% } %>
+
+    </nav>
+
+    <a class="salir" href="${pageContext.request.contextPath}/LogoutServlet">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Cerrar sesión
+    </a>
+
+    <div class="version">
+        PawCare v1.0
+    </div>
+
+</aside>

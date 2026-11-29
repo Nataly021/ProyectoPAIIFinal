@@ -1,0 +1,16 @@
+<%
+    String textoOk = Util.mensajeOk(request.getParameter("ok"));
+    String textoError = (String) request.getAttribute("error");
+%>
+<% if (textoOk != null) { %>
+    <div class="mensaje-ok">
+        <i class="fa-solid fa-circle-check"></i>
+        <%= Util.esc(textoOk) %>
+    </div>
+<% } %>
+<% if (textoError != null) { %>
+    <div class="mensaje-error">
+        <i class="fa-solid fa-triangle-exclamation"></i>
+        <%= Util.esc(textoError) %>
+    </div>
+<% } %>
